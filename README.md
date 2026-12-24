@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:22c55e&height=180&section=header&text=0xposa&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Founder%20of%20E%20Qariin&descAlignY=58&descSize=20" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=22C55E&center=true&vCenter=true&width=560&lines=Building+E+Qariin+for+Indonesian+Muslims;Social+Media+Admin+%26+Community+Manager;Community+protects+community" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=22C55E&center=true&vCenter=true&width=560&lines=Building+E+Qariin+for+global+Muslims;Social+Media+Admin+%26+Community+Manager;Community+protects+community" alt="Typing SVG"/>
 
 [![X](https://img.shields.io/badge/X-@0xposa-black?style=for-the-badge&logo=x)](https://x.com/0xposa)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nandi-nurrahman-39a9183a7)
