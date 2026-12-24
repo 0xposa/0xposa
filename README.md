@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:22c55e&height=180&section=header&text=0xposa&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Founder%20of%20E%20Qariin&descAlignY=58&descSize=20" width="100%"/>
+![Header](header.svg)
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=22C55E&center=true&vCenter=true&width=560&lines=Building+E+Qariin+for+Indonesian+Muslims;Social+Media+Admin+%26+Community+Manager;Community+protects+community" alt="Typing SVG"/>
 
