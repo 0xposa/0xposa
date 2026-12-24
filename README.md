@@ -8,7 +8,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nandi-nurrahman-39a9183a7)
 [![E Qariin](https://img.shields.io/badge/E%20Qariin-Live-16a34a?style=for-the-badge)](https://muslimplus.vercel.app)
 
-Makassar, Indonesia · Open to remote work
 
 </div>
 
