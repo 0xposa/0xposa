@@ -39,6 +39,16 @@ open Quran data, and tools for agents.
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=0xposa&show_icons=true&hide_border=true&theme=transparent)
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=0xposa&layout=compact&hide_border=true&theme=transparent)
 
+
+## Activity
+
+<div align="center">
+
+![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=0xposa&theme=react-dark&hide_border=true&area=true)
+![Streak](https://streak-stats.demolab.com?user=0xposa&hide_border=true&theme=transparent)
+
+</div>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,100:0f766e&height=110&section=footer" width="100%"/>
 
 </div>
