@@ -46,6 +46,8 @@ open Quran data, and tools for agents.
 
 ![Contribution graph](https://ghchart.rshah.org/22c55e/0xposa)
 ![Streak](https://streak-stats.demolab.com?user=0xposa&hide_border=true&theme=transparent)
+![Productive time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=0xposa&theme=transparent)
+![Repos per language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=0xposa&theme=transparent)
 
 </div>
 
