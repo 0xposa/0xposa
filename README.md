@@ -44,7 +44,7 @@ open Quran data, and tools for agents.
 
 <div align="center">
 
-![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=0xposa&theme=react-dark&hide_border=true&area=true)
+![Contribution graph](https://ghchart.rshah.org/22c55e/0xposa)
 ![Streak](https://streak-stats.demolab.com?user=0xposa&hide_border=true&theme=transparent)
 
 </div>
