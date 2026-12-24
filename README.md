@@ -1,5 +1,3 @@
-# Assalamualaikum, I am 0xposa 👋
-
 Founder of **E Qariin**, building an app for Indonesian Muslims.
 Social Media Admin & Community Manager, open to remote work.
 Based in Makassar, Indonesia.
