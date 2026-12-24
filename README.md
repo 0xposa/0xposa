@@ -13,14 +13,6 @@
 
 ---
 
-## Featured
-
-| Project | What it is |
-|---|---|
-| [EQariin](https://github.com/0xposa/EQariin) | E Qariin app, live at [muslimplus.vercel.app](https://muslimplus.vercel.app) |
-| [eqariin-alquran-data](https://github.com/0xposa/eqariin-alquran-data) | Open Quran datasets, human translations verified verse by verse |
-| [TheSkills](https://github.com/0xposa/TheSkills) | Collection of agent skills grouped by use |
-
 ## Stack
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
