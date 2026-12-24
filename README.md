@@ -13,7 +13,6 @@
 
 ---
 
-![Matrix rain](matrix.svg)
 
 ## Stack
 
